@@ -19,7 +19,7 @@
   "dependencies": {
     "@evnotify/middlewares": "^1.0.8",
     "@evnotify/utils": "^1.0.4",
-    "axios": "^0.19.2",
+    "axios": "^0.36.0",
     "cors": "^2.8.5",
     "express": "^4.17.1",
     "mongoose": "^5.9.13"
